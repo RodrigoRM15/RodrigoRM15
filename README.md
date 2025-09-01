@@ -14,3 +14,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+#Presentacion 
+## ¿Quien soy? 
+Soy un estudiante de la UNAM, estudio en la Fes Iztacala y acudo a clase de Informatica ecologica 
+Tengo 20 años, Soy del Estado de México exactamente de Cuautitlan Izcalli 
+
+
+
+
+
+
+
+
+
+
+
